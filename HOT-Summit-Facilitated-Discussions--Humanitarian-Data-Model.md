@@ -4,36 +4,10 @@ Additional resources-  [Wiki Link 1](https://wiki.openstreetmap.org/wiki/Humanit
 ## Aim
 Select map features and associated tags for a new Humanitarian OpenStreetMap Team Data Model (formerly Humanitarian Data Model) as an initial draft. The HDM has been long overdue for a review, with many of the current features inappropriate for humanitarian application, while there are also potentially useful features that are missing. Deciding on what features should be included is difficult, as there is a wide range of humanitarian responses, requiring specific data, depending on the nature of the situation. Input from the facilitated discussion will help to get an idea of what the ‘representative’ OSM community would like to get from the HDM, and whether or not there should be one general HDM or that there should be versions of the HDM depending on the response type, for example, is it related to natural hazard planning, or mapping refugee camps. 
 
-Schedule
-
-Introductions + Session Aim                    (10 mins)
-Overview of HDM                                      (10 mins)
-Case Study Data Models                          (10 mins)
-Refugee
-Health
-WASH ?
-…?
-Discussion:	                                      (10 mins)
-One Core HDM 
-        or
-Multiple Focused HDMs
-Brainstorming:                                          (20 mins)
-One Core HDM
-Focused HDM Scenarios
-Conclusion                                                 (10 mins)
-Identify HDM Team 
-Next Steps
-
-Total 70 mins
-
-
-Thematic Mapping
+##Thematic Mapping
 What is thematic mapping? A thematic map is a type of map specifically designed to "show a particular theme connected with a specific geographic area.
 
-
-
-HDM History
-
+## HDM History
 Will Skora 
 3/12/16
 
@@ -45,9 +19,6 @@ IMHO, the HDM name is ambiguous and when I was very involved in HOT, I didn't un
 
 Regards,
 Will
-
-
-
 
 ## Case Studies
 
