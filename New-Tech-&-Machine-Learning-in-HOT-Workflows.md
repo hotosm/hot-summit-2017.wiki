@@ -1,5 +1,6 @@
 # Machine Learning in the HOT Pipeline
 The goal of this session is to dream about how the HOT tie of the future work. And then to figure out our responsibility in delivering that dream. We will determine what role new machine learning tools should play in HOT’s work. We will get very specific about where such tools add the most value to the work of the HOT community. We’ll collaboratively design the workflow and tools that HOT Nation will use in the days to come.
+For additional information see [blog post](https://developmentseed.org/blog/2017/09/15/power-mapping-with-machine-learning/) by discussion leader, Ian Schuler of Development Seed. 
 ## Advance Reading / Prompt
 Start with First Principles
 HOT's mission is to reduce the impact of disasters on the world's most vulnerable by creating a better data ecosystem for humanitarian response and disaster mitigation.
